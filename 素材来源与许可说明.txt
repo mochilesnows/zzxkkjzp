@@ -1,0 +1,14 @@
+敌人素材来源与许可说明
+========================
+新素材: NES 复古像素风"中世纪骑士", 走路姿态(4 帧走路的第 2 帧), 东南西北 4 方向。
+来源:   OpenGameArt - "RPG Character 'Knight' (NES)"
+        https://opengameart.org/content/rpg-character-knight-nes
+作者:   Chasersgaming (https://chasersgaming.itch.io)
+许可:   CC0 公有领域 (https://creativecommons.org/publicdomain/zero/1.0/)
+        免费商用均可, 无需署名; 作者希望使用后注明出处表示感谢, 特此鸣谢。
+
+已做处理:
+1. 从素材包 Walk 动作 strip 中取东南西北 4 方向各 1 帧;
+2. 把会被游戏运行时"抠底逻辑"误删的纯黑(<18)描边与纯白(>240)高光像素
+   微调到安全色阶, 避免在游戏里被误抠成镂空;
+3. 4 倍最近邻放大, 保持像素风清晰度。
