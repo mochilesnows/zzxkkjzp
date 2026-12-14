@@ -22,6 +22,5 @@ PE 版本信息（右键 exe → 属性 → 详细信息）
   ProductName      塔防·保卫BOSS
   LegalCopyright   Copyright (C) 2026 张正轩
   Comments         zzxkkjzp 张正轩 科技节作品
-  版本资源文件：version_win.txt / version_dev.txt
-  重新打包时加参数：--version-file version_win.txt（DEV 版用 version_dev.txt，要给绝对路径）
-  PE 版本信息只能写在 exe 上；.py 源码没有这个，源码里的署名看文件最后一行 _sig
+  PE 版本信息只写在 exe 上；.py 源码没有 PE 头，源码里的署名看文件最后一行 _sig
+  重新打包要恢复版本信息时，用 pyinstaller 的 --version-file（VSVersionInfo 格式，语言 2052 / 代码页 1200）重新生成一份
