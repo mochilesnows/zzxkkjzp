@@ -16,3 +16,12 @@ E:/塔防原版/
   铲子：点塔拆塔（返还一半）、点已有路铲路、点空地修路（都有连通性保护）
   开局点棋盘中央的绿色「开始」（或按空格）；顶栏中间偏左是暂停
 github: https://github.com/mochilesnows/zzxkkjzp
+
+PE 版本信息（右键 exe → 属性 → 详细信息）
+  CompanyName      张正轩
+  ProductName      塔防·保卫BOSS
+  LegalCopyright   Copyright (C) 2026 张正轩
+  Comments         zzxkkjzp 张正轩 科技节作品
+  版本资源文件：version_win.txt / version_dev.txt
+  重新打包时加参数：--version-file version_win.txt（DEV 版用 version_dev.txt，要给绝对路径）
+  PE 版本信息只能写在 exe 上；.py 源码没有这个，源码里的署名看文件最后一行 _sig
